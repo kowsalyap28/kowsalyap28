@@ -8,9 +8,9 @@
 </p>
 <div align="center">
   <a href="https://github.com/kowsalyap28">
-    <img src="https://img.shields.io/github/followers/kowsalyap28?style=for-the-badge&logo=github&color=7C3AED&labelColor=0D1117" alt="GitHub Followers">
+    <img src="https://img.shields.io/github/followers/kowsalyap28?style=for-the-badge&color=7C3AED&logo=github&color=7C3AD&labelColor=7C3AED" alt="GitHub Followers">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=kowsalyap28&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile Views">
+  <!-- <img src="https://komarev.com/ghpvc/?username=kowsalyap28&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile Views"> -->
 </div>
 <hr>
 # 💫 About Me:
